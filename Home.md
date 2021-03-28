@@ -1,0 +1,5 @@
+Welcome to the Josephson_Junction_Neuromorphic-Raspi4- wiki!
+
+This project involves the creation of a simple neural network by simulating Josephson junctions. Here the physics of the system will be described in greater detail. A Josephson Junction is a special circuit component that makes use of quantum tunneling to produce a macroscopic effect. The tunneling of special Cooper pairs of this component produces a current that is not based on the potential difference at the junction but rather the phase difference. The make up of a Josephson Junction is as follows: a connection of two super conductors via a weak link that is either an insulator, a non conducting material, or a physically restrained section (SIS, SNS, and SsS respectively). 
+
+Current in a Josephson Junction must obey Kirkoff's Law: $I = I_s + I_N + I_D I_F$
