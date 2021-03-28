@@ -27,5 +27,8 @@ Which can be rewritten as
 <img src="https://latex.codecogs.com/gif.latex?I = I_csin{\varphi}+G_N(V)\frac{\Phi_0}{2\pi}\frac{d\varphi}{dt}+C\frac{\Phi_0}{2\pi}\frac{d^2\varphi}{dt^2}+I_F"/>  
 from  our voltage phase relation. Note that the flux quanta <img src="https://latex.codecogs.com/gif.latex?\Phi_0"/> absorbed the charge and Plank's constant.  
 
-If the fluctuating current is negligible and we make a time transformation of <img src="https://latex.codecogs.com/gif.latex?\tau = "/>
+If the fluctuating current is negligible and normalize time by taking <img src="https://latex.codecogs.com/gif.latex?\tau = \frac{\Phi_0}{2\pi I_c R}"/>, we can nondimensionalize the entire function to be tunable by a single parameter:  
+
+<img src="https://latex.codecogs.com/gif.latex?\ddot\varphi+\alpha\dot\varphi+sin{\varphi}=i"/>
+
 ## The Single Neuron
