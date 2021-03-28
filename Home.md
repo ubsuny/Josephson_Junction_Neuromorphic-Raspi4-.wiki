@@ -13,7 +13,7 @@ The <img src="https://latex.codecogs.com/gif.latex?I_s" /> is our supercurrent t
 The Josephson junction has a voltage phase relation of:  
 <img src="https://latex.codecogs.com/gif.latex?\frac{d\varphi}{dt}=\frac{2eV}{\hbar}"/>
 
-Here our normal current is a result of the quasiparticles created by the thermal break up of Cooper pairs in the junction with a voltage applied from the voltage phase relation. If thre was no voltage applied these particles would not contribute to the current, but when they do we get the relation:\
+Here our normal current is a result of the quasiparticles created by the thermal break up of Cooper pairs in the junction with a voltage applied from the voltage phase relation. If there was no voltage applied these particles would not contribute to the current, but when they do we get the relation:\
 <img src="https://latex.codecogs.com/gif.latex?I_N = G_N V"/> where <img src="https://latex.codecogs.com/gif.latex?G_N = 1/R_n"/> is the normal conductance.
 
 If the voltage changes, then the junction has a displacement current from the relation: \
@@ -27,5 +27,5 @@ Which can be rewritten as
 <img src="https://latex.codecogs.com/gif.latex?I = I_csin{\varphi}+G_N(V)\frac{\Phi_0}{2\pi}\frac{d\varphi}{dt}+C\frac{\Phi_0}{2\pi}\frac{d^2\varphi}{dt^2}+I_F"/>  
 from  our voltage phase relation. Note that the flux quanta <img src="https://latex.codecogs.com/gif.latex?\Phi_0"/> absorbed the charge and Plank's constant.  
 
-If the fluctating current is negligible and we make a time transformation of <img src="https://latex.codecogs.com/gif.latex?\tau = "/>
-## The Single Nueron
+If the fluctuating current is negligible and we make a time transformation of <img src="https://latex.codecogs.com/gif.latex?\tau = "/>
+## The Single Neuron
