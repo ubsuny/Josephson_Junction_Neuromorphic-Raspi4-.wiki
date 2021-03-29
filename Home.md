@@ -45,15 +45,19 @@ These methods are stable enough to be used to reproduce figures (MIT slides 16-1
 
 When you take two junctions and assemble them in a configuration known as a Rapid Single Flux Quantum, RSFQ, circuit (Crotty p.1)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> the two junctions becomes coupled forming a system of equations:
 
-<img src="https://latex.codecogs.com/gif.latex?\ddot{\phi_p}+\Gamma\dot{\phi_p}+sin{(\phi_p)}=i_p=-\lambda(\phi_c + \phi_)+\Lambda_s i_{in}+(1-\Lambda_p)i_b"/>  
+<img src="https://latex.codecogs.com/gif.latex?\ddot{\phi_p}+\alpha\dot{\phi_p}+sin{(\phi_p)}=i_p=-\lambda(\phi_c + \phi_)+\Lambda_s i_{in}+(1-\Lambda_p)i_b"/>  
 
 and  
 
-<img src="https://latex.codecogs.com/gif.latex?\eta[\ddot{\phi_c}+\Gamma\dot{\phi_c}+sin{(\phi_c)}]=i_c=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}-\Lambda_p i_b"/>  
+<img src="https://latex.codecogs.com/gif.latex?\eta[\ddot{\phi_c}+\alpha\dot{\phi_c}+sin{(\phi_c)}]=i_c=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}-\Lambda_p i_b"/>  
+
+Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behaviour that mimics a biological nueron activation. Physically this periodic behaviour is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behaviour of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>.
+
+<img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/6f91fb6a2caa5e327d2725b675704241b42a109d/Neuron.png" />
 
 ## Simple Neural Network
 
-
+This is the final step in the project that will be the focuse of the later half of the year for the final project. This is/will be noted in the issues.
 
 ## References
 
@@ -61,4 +65,6 @@ and
 
 <img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> Crotty, P., Schult, D., &amp; Segall, K. (2010). Josephson junction simulation of neurons. Physical Review E, 82(1). doi:10.1103/physreve.82.011914  
 
-<img src="https://latex.codecogs.com/gif.latex?^{[3]}"/> Generalized Josephson Junctions. (2003). Lecture Notes, Massachusetts Institute of Technology, Cambridge. Retrieved from http://web.mit.edu/6.763/www/FT03/Lectures/Lecture13.pdf
+<img src="https://latex.codecogs.com/gif.latex?^{[3]}"/> Generalized Josephson Junctions. (2003). Lecture Notes, Massachusetts Institute of Technology, Cambridge. Retrieved from http://web.mit.edu/6.763/www/FT03/Lectures/Lecture13.pdf  
+
+<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> Cheng, R., Goteti, U. S., &amp; Hamilton, M. C. (2019). Superconducting neuromorphic computing using Quantum Phase-Slip Junctions. IEEE Transactions on Applied Superconductivity, 29(5), 1-5. doi:10.1109/tasc.2019.2892111  
