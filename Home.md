@@ -49,7 +49,7 @@ These methods are stable enough to be used to reproduce figures (MIT slides 16-1
 
 
 
-## 
+## References
 
 <img src="https://latex.codecogs.com/gif.latex?^{[1]}"/> Gross, R., &amp; Marx, A. (2005). Applied Superconductivity: Josephson Effect and Superconducting Electronics. Manuscript, Walther-Meißner-Institut, Garching. Retrieved from https://www.wmi.badw.de/teaching/Lecturenotes/AS/AS_Chapter3.pdf  
 
