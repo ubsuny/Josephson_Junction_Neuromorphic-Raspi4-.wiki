@@ -43,7 +43,13 @@ These methods are stable enough to be used to reproduce figures (MIT slides 16-1
 
 ## The Single Neuron
 
+When you take two junctions and assemble them in a configuration known as a Rapid Single Flux Quantum, RSFQ, circuit (Crotty p.1)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> the two junctions becomes coupled forming a system of equations:
 
+<img src="https://latex.codecogs.com/gif.latex?\ddot{\phi_p}+\Gamma\dot{\phi_p}+sin{(\phi_p)}=i_p=-\lambda(\phi_c + \phi_)+\Lambda_s i_{in}+(1-\Lambda_p)i_b"/>  
+
+and  
+
+<img src="https://latex.codecogs.com/gif.latex?\eta[\ddot{\phi_c}+\Gamma\dot{\phi_c}+sin{(\phi_c)}]=i_c=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}-\Lambda_p i_b"/>  
 
 ## Simple Neural Network
 
