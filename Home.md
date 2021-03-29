@@ -61,6 +61,8 @@ Param:
 
 <img src="https://latex.codecogs.com/gif.latex?\lambda = 0.1, \alpha = 1.5, \Lambda_s = \Lambda_b = 0.5, \eta = 1, i_{in} = 0.21"/>
 
+The behavior of this system mimics the biological process of a neuron<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>, so with this we can build a neural network.
+
 ## Simple Neural Network
 
 This is the final step in the project that will be the focus of the later half of the year for the final project. This is/will be noted in the issues. Some papers have been identified, but have yet to be applied to reference them.
