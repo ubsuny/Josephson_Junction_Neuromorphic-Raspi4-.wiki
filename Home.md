@@ -55,11 +55,15 @@ and
 
 Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behaviour that mimics a biological nueron activation. Physically this periodic behaviour is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behaviour of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. Where v is the first normalized time derivative of the phase.
 
-<img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/6f91fb6a2caa5e327d2725b675704241b42a109d/Neuron.png" />
+<img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/6f91fb6a2caa5e327d2725b675704241b42a109d/Neuron.png" />  
+
+Param:
+
+<img src="https://latex.codecogs.com/gif.latex?\lambda = 0.1, \alpha = 1.5, \Lambda_s = \Lambda_b = 0.5, \eta = 1, i_{in} = 0.21"/>
 
 ## Simple Neural Network
 
-This is the final step in the project that will be the focuse of the later half of the year for the final project. This is/will be noted in the issues. Some papers have been identified, but have yet to be applied to reference them.
+This is the final step in the project that will be the focus of the later half of the year for the final project. This is/will be noted in the issues. Some papers have been identified, but have yet to be applied to reference them.
 
 ## References
 
