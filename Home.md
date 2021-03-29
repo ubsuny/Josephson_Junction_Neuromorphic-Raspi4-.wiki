@@ -23,21 +23,21 @@ If the voltage changes, then the junction has a displacement current from the re
 
 Lastly, there is also fluctuation current from the thermal noise in the junction.
 
-Using these equations, we can rewrite the current as follows for the basic equation of a Josephson Junction:  
+Using these equations, we can rewrite the current as follows for the basic equawtion of a Josephson Junction:  
 <img src="https://latex.codecogs.com/gif.latex?I = I_csin{\varphi}+G_N(V)V+C\frac{dV}{dt}+I_F"/>  
 Which can be rewritten as  
 <img src="https://latex.codecogs.com/gif.latex?I = I_csin{\varphi}+G_N(V)\frac{\Phi_0}{2\pi}\frac{d\varphi}{dt}+C\frac{\Phi_0}{2\pi}\frac{d^2\varphi}{dt^2}+I_F"/>  
 from  our voltage phase relation. Note that the flux quanta <img src="https://latex.codecogs.com/gif.latex?\Phi_0"/> absorbed the charge and Plank's constant.  
 
-If the fluctuating current is negligible and normalize time by taking <img src="https://latex.codecogs.com/gif.latex?\tau = \frac{t\Phi_0}{2\pi I_c R}"/>, we can nondimensionalize the entire function to be tunable by a single parameter:  
+If the fluctuating current is negligible and normalize time by taking <img src="https://latex.codecogs.com/gif.latex?\tau = t\sqrt{\frac{\Phi_0 C}{2\pi I_c}}"/>, we can nondimensionalize the entire function to be tunable by a single parameter:  
 
-<img src="https://latex.codecogs.com/gif.latex?\ddot\varphi+\alpha\dot\varphi+sin{\varphi}=i"/> where the time derivatives are with respect to the normalized time with <img src="https://latex.codecogs.com/gif.latex?\alpha = \sqrt{\frac{\Phi_0}{2\pi R^2 C}}"/>.
+<img src="https://latex.codecogs.com/gif.latex?\ddot\varphi+\alpha\dot\varphi+sin{\varphi}=i ^{[2]}"/> where the time derivatives are with respect to the normalized time with <img src="https://latex.codecogs.com/gif.latex?\alpha = \sqrt{\frac{\Phi_0}{2\pi R^2 I_c C}}"/>.
 
 Examining the equation shows that this is a model for a damped pendulum which can easily be numerically solved with Newton's method for each derivative:  
 <img src="https://latex.codecogs.com/gif.latex?\varphi_{n+1}=\varphi_{n}+\dot\varphi_{n}\Delta t"/>  
 <img src="https://latex.codecogs.com/gif.latex?\dot\varphi_{n+1}=\dot\varphi_{n}+(i-sin{\varphi_n}-\alpha\dot\varphi_{n})\Delta t"/>  
 
-These methods are stable enough to be used to reproduce figures (slides 16-17)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> shown in my code.
+These methods are stable enough to be used to reproduce figures (MIT slides 16-17)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> shown in my code.
 
 
 
@@ -53,4 +53,6 @@ These methods are stable enough to be used to reproduce figures (slides 16-17)<i
 
 <img src="https://latex.codecogs.com/gif.latex?^{[1]}"/> Gross, R., &amp; Marx, A. (2005). Applied Superconductivity: Josephson Effect and Superconducting Electronics. Manuscript, Walther-Meißner-Institut, Garching. Retrieved from https://www.wmi.badw.de/teaching/Lecturenotes/AS/AS_Chapter3.pdf  
 
-<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> Generalized Josephson Junctions. (2003). Lecture Notes, Massachusetts Institute of Technology, Cambridge. Retrieved from http://web.mit.edu/6.763/www/FT03/Lectures/Lecture13.pdf
+<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> Crotty, P., Schult, D., &amp; Segall, K. (2010). Josephson junction simulation of neurons. Physical Review E, 82(1). doi:10.1103/physreve.82.011914  
+
+<img src="https://latex.codecogs.com/gif.latex?^{[3]}"/> Generalized Josephson Junctions. (2003). Lecture Notes, Massachusetts Institute of Technology, Cambridge. Retrieved from http://web.mit.edu/6.763/www/FT03/Lectures/Lecture13.pdf
