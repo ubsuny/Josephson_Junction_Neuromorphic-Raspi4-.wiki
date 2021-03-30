@@ -61,7 +61,7 @@ Param:
 
 <img src="https://latex.codecogs.com/gif.latex?\lambda = 0.1, \alpha = 1.5, \Lambda_s = \Lambda_b = 0.5, \eta = 1, i_{in} = 0.21"/>
 
-The behavior of this system mimics the biological process of a neuron, with the profile matching the shape of the action potential of the Hodgkin-Huxley model (p2)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. This is because each junction is individually acting like the Sodium and Potassium ion channels in a neuron (p1)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. With this it is now possible to assemble the neurons in a network which would in theory run at the order of picoseconds, With real neurons running at milliseconds. This will hopefully be much faster than current digital or analog systems for these models.
+The behavior of this system mimics the biological process of a neuron, with the profile matching the shape of the action potential of the Hodgkin-Huxley model (Crotty p.2)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. This is because each junction is individually acting like the Sodium and Potassium ion channels in a neuron (Crotty p.1)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. With this it is now possible to assemble the neurons in a network which would in theory run at the order of picoseconds, With real neurons running at milliseconds. This will hopefully be much faster than current digital or analog systems for these models.
 
 ## Simple Neural Network
 
