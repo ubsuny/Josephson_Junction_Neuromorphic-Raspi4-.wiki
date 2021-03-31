@@ -2,7 +2,7 @@
 
 This project involves the creation of a simple neural network by simulating Josephson junctions. Here the physics of the system will be described in greater detail. A Josephson Junction is a special circuit component that makes use of quantum tunneling to produce a macroscopic effect. The tunneling of special Cooper pairs of this component produces a current that is not based on the potential difference at the junction but rather the phase difference. The make up of a Josephson Junction is as follows: a connection of two super conductors via a weak link that is either an insulator, a non conducting material, or a physically restrained section (SIS, SNS, and SsS respectively). 
 
-## The Josephson Junction
+## The Josephson Junction ('Single Junction.ipynb')
 
 Current in a Josephson Junction must obey Kirkoff's Law:  
 <img src="https://latex.codecogs.com/gif.latex?I = I_S+ I_N + I_D + I_F"/> 
@@ -37,11 +37,11 @@ Examining the equation shows that this is a model for a damped pendulum which ca
 <img src="https://latex.codecogs.com/gif.latex?\varphi_{n+1}=\varphi_{n}+\dot\varphi_{n}\Delta t"/>  
 <img src="https://latex.codecogs.com/gif.latex?\dot\varphi_{n+1}=\dot\varphi_{n}+(i-sin{\varphi_n}-\alpha\dot\varphi_{n})\Delta t"/>  
 
-These methods are stable enough to be used to reproduce figures (MIT slides 16-17)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> shown in my code.
+These methods are stable enough to be used to reproduce figures (MIT slides 16-17)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> shown in the 'Single Junction.ipynb' file.
 
 
 
-## The Single Neuron
+## The Single Neuron ('Single Neuron.ipynb')
 
 <img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/9f1dea5d748eb91082565aff98a906367266ad12/Circuit.png"/>
 
@@ -53,7 +53,7 @@ and
 
 <img src="https://latex.codecogs.com/gif.latex?\eta[\ddot{\phi_c}+\alpha\dot{\phi_c}+sin{(\phi_c)}]=i_c=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}-\Lambda_p i_b"/>  
 
-Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behaviour that mimics a biological nueron activation. Physically this periodic behaviour is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behaviour of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. Where v is the first normalized time derivative of the phase.
+Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behaviour that mimics a biological nueron activation. Physically this periodic behaviour is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behaviour of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> in the 'Single Neuron.ipynb' notebook. Where v is the first normalized time derivative of the phase.
 
 <img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/6f91fb6a2caa5e327d2725b675704241b42a109d/Neuron.png" />  
 
@@ -66,7 +66,7 @@ The following table from Crotty<img src="https://latex.codecogs.com/gif.latex?^{
 <img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/46cbf6a760323c80ec6d350c8ecacf3e1340f6b1/Speeds.png'/>  
 Comparing all the models, the estimated time for a JJ is orders of magnitudes higher than the other models, especially as the numbers of neurons increase. This is also true for sparse and dense networks, which represents the neurons being unconnected or connected all together respectively. Therefore, providing that a network can be created from these junctions, the overall speed of simulating biological neural networks should increase quite dramatically.
 
-## Simple Neural Network
+## Simple Neural Network (No notebook file yet)
 
 This is the final step in the project that will be the focus of the later half of the year for the final project. This is/will be noted in the issues. Some papers have been identified, but have yet to be applied to reference them.
 
