@@ -68,7 +68,7 @@ Comparing all the models, the estimated time for a JJ is orders of magnitudes hi
 
 ## Simple Neural Network (No notebook file yet)
 
-The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. Here my architecture is simple, there are two inputs for A and B and sent into a hidden layer with 4 weights, and then there is a single output. Here it is pictured:
+The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. Here my architecture is simple, there are two inputs for A and B and sent into a hidden layer with 4 weights, and then there is a single output. Here it is pictured<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/>:
 
 <img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/4c013f57c8ffa25de4aa085bf233fea19e6d43db/Neural%20Networking/nn.jpg'/>
 
@@ -89,3 +89,5 @@ This is for networks that behave much like neurons that fire when they reach a s
 <img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> Cheng, R., Goteti, U. S., &amp; Hamilton, M. C. (2019). Superconducting neuromorphic computing using Quantum Phase-Slip Junctions. IEEE Transactions on Applied Superconductivity, 29(5), 1-5. doi:10.1109/tasc.2019.2892111  
 
 <img src="https://latex.codecogs.com/gif.latex?^{[5]}"/> Loy, J. (2020, March 4). How to build your own Neural Network from scratch in Python. Medium. https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6. 
+
+<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/> http://alexlenail.me/NN-SVG/index.html
