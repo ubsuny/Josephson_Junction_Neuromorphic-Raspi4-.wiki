@@ -68,9 +68,11 @@ Comparing all the models, the estimated time for a JJ is orders of magnitudes hi
 
 ## Simple Neural Network (No notebook file yet)
 
-The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. 
+The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. Here my architecture is simple, there are two inputs for A and B and sent into a hidden layer with 4 weights, and then there is a single output. Here it is pictured:
 
-The math behind the neural network is explained in much better detail, so I highly recommend looking at the guide referenced. My neural network model was to determine what the outputs of an XOR (exclusive or) logic gate. It was able to minimize its losses after about 400 iterations of training. Now the next step is to go about creating the network for the Josephson Junctions.
+<img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/4c013f57c8ffa25de4aa085bf233fea19e6d43db/Neural%20Networking/nn.jpg'/>
+
+The math behind the neural network is explained in much better detail [here](https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6), so I highly recommend looking at it and trying it yourself. My neural network model was to determine what the outputs of an XOR (exclusive or) logic gate. It was able to minimize its losses after about 400 iterations of training. Now the next step is to go about creating the network for the Josephson Junctions.
 
 This however is not as simple as just using a function because now the system is not based on a simple processing with iterating. The model is now producing continuous current (it is simply discretized to be computed). This means that a specific type of neural network is needed. This model is called a Spiking Neural Network.
 
