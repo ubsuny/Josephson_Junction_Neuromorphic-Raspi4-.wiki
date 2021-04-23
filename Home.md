@@ -68,7 +68,13 @@ Comparing all the models, the estimated time for a JJ is orders of magnitudes hi
 
 ## Simple Neural Network (No notebook file yet)
 
-This is the final step in the project that will be the focus of the later half of the year for the final project. This is/will be noted in the issues. Some papers have been identified, but have yet to be applied to reference them.
+The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. 
+
+The math behind the neural network is explained in much better detail, so I highly recommend looking at the guide referenced. My neural network model was to determine what the outputs of an XOR (exclusive or) logic gate. It was able to minimize its losses after about 400 iterations of training. Now the next step is to go about creating the network for the Josephson Junctions.
+
+This however is not as simple as just using a function because now the system is not based on a simple processing with iterating. The model is now producing continuous current (it is simply discretized to be computed). This means that a specific type of neural network is needed. This model is called a Spiking Neural Network.
+
+This is for networks that behave much like neurons that fire when they reach a specific threshold of input, which is how they transmit information. The model of the Josephson junctions is exactly what is needed for a spiking neural network. Now instead of having inputs weights and outputs there are input neurons synapses and output neurons.
 
 ## References
 
@@ -79,3 +85,5 @@ This is the final step in the project that will be the focus of the later half o
 <img src="https://latex.codecogs.com/gif.latex?^{[3]}"/> Generalized Josephson Junctions. (2003). Lecture Notes, Massachusetts Institute of Technology, Cambridge. Retrieved from http://web.mit.edu/6.763/www/FT03/Lectures/Lecture13.pdf  
 
 <img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> Cheng, R., Goteti, U. S., &amp; Hamilton, M. C. (2019). Superconducting neuromorphic computing using Quantum Phase-Slip Junctions. IEEE Transactions on Applied Superconductivity, 29(5), 1-5. doi:10.1109/tasc.2019.2892111  
+
+<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/> Loy, J. (2020, March 4). How to build your own Neural Network from scratch in Python. Medium. https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6. 
