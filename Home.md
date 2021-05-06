@@ -47,7 +47,7 @@ These methods are stable enough to be used to reproduce figures (MIT slides 16-1
 
 When you take two junctions and assemble them in a configuration known as a Rapid Single Flux Quantum, RSFQ, circuit shown above (Crotty p.1)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> the two junctions becomes coupled forming a system of equations:
 
-<img src="https://latex.codecogs.com/gif.latex?\ddot{\phi_p}+\alpha\dot{\phi_p}+sin{(\phi_p)}=i_p=-\lambda(\phi_c + \phi_)+\Lambda_s i_{in}+(1-\Lambda_p)i_b"/>  
+<img src="https://latex.codecogs.com/gif.latex?\ddot{\phi_p}+\alpha\dot{\phi_p}+sin{(\phi_p)}=i_p=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}+(1-\Lambda_p)i_b"/>  
 
 and  
 
@@ -66,7 +66,7 @@ The following table from Crotty<img src="https://latex.codecogs.com/gif.latex?^{
 <img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/46cbf6a760323c80ec6d350c8ecacf3e1340f6b1/Speeds.png'/>  
 Comparing all the models, the estimated time for a JJ is orders of magnitudes higher than the other models, especially as the numbers of neurons increase. This is also true for sparse and dense networks, which represents the neurons being unconnected or connected all together respectively. Therefore, providing that a network can be created from these junctions, the overall speed of simulating biological neural networks should increase quite dramatically.
 
-## Simple Neural Network (No notebook file yet)
+## Simple Neural Network
 
 The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. Here my architecture is simple, there are two inputs for A and B and sent into a hidden layer with 4 weights, and then there is a single output. Here it is pictured<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/>:
 
