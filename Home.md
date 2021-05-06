@@ -53,7 +53,7 @@ and
 
 <img src="https://latex.codecogs.com/gif.latex?\eta[\ddot{\phi_c}+\alpha\dot{\phi_c}+sin{(\phi_c)}]=i_c=-\lambda(\phi_c + \phi_p)+\Lambda_s i_{in}-\Lambda_p i_b"/>  
 
-Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behaviour that mimics a biological nueron activation. Physically this periodic behaviour is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behaviour of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> in the 'Single Neuron.ipynb' notebook. Where v is the first normalized time derivative of the phase.
+Again, even though these are coupled ODE's, newton's method can still be used to solve them. With the correct parameters given by Crotty (p.4)<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>. We can see behavior that mimics a biological nueron activation. Physically this periodic behavior is phase slipping of a double pendulum.<img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> This was used to recreate the figure showing the neuromorphic behavior of the system shown in Fig. 2b of Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/> in the 'Single Neuron.ipynb' notebook. Where v is the first normalized time derivative of the phase.
 
 <img src="https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/6f91fb6a2caa5e327d2725b675704241b42a109d/Neuron.png" />  
 
