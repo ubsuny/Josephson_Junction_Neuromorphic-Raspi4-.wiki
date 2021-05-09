@@ -78,6 +78,22 @@ This however is not as simple as just using a function because now the system is
 
 This is for networks that behave much like neurons that fire when they reach a specific threshold of input, which is how they transmit information. The model of the Josephson junctions is exactly what is needed for a spiking neural network. Now instead of having inputs weights and outputs there are input neurons synapses and output neurons.
 
+## Connecting Neurons and Forming a Network
+
+In order to create a network of neurons, the first thing needed to do is give them the ability to connect through each other. Biologically, this is the synapse between the neurons, and is required to make other neurons fire. These are also the connections in our neural network and will what the weights of the network will be applied to. In Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>, the potential and the current of the synapse follow a system of coupled differential equations:  
+
+<img src="https://latex.codecogs.com/gif.latex?\frac{1}{\Omega_0^2}\ddot{v}_{out}+\frac{Q}{\Omega_0}\dot{v}_{out}+v_{out}=v_p-\frac{Q \Omega_0 \Lambda_{syn}}{\lambda}i_{12} - \frac{\Lambda_{syn}}{lambda}\dot{i}_{12}"/>  
+
+and  
+
+<img src="https://latex.codecogs.com/gif.latex?\frac{\Lambda_{syn}(1-\Lambda_{syn})}{\lambda}\dot{i}_{12}+\frac{r_{12}}{\Gamma}i_{12}=v_{out}-\Lambda_{syn}(v_{c2}+v_{p2})"/>
+
+In the Connecting Neurons notebook, I show a single neuron driving another neuron when it fires by having a current that is only on for a length of time. When the first neuron stops, so does the driven one.
+
+## Spike Train, Membrane Potential and Learning
+
+Spiking neural networks now have an added complexity in that everything must be done in 'real time'. Weights can not be easily back propagated by a simple loss function.
+
 ## References
 
 <img src="https://latex.codecogs.com/gif.latex?^{[1]}"/> Gross, R., &amp; Marx, A. (2005). Applied Superconductivity: Josephson Effect and Superconducting Electronics. Manuscript, Walther-Meißner-Institut, Garching. Retrieved from https://www.wmi.badw.de/teaching/Lecturenotes/AS/AS_Chapter3.pdf  
