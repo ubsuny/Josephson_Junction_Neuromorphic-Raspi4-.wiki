@@ -114,7 +114,7 @@ There is some learning happening and the system responds better to the first inp
 
 ### Further Work
 
-The network does have the beginnings of something that can actually work. There are flaws to the learning methods discussed in the notebook and the implementation of the code could be improved. Feel free to give this a try for yourself and improve upon the code. Looking at the source papers and looking more into the methods of learning would be the best to implement. The neuron model itself works properly and now it is the infrastructure that needs to be tinkered with.
+The network does have the beginnings of something that can actually work. There are flaws to the learning methods discussed in the notebook and the implementation of the code could be improved. Feel free to give this a try for yourself and improve upon the code. Looking at the source papers and looking more into the methods of learning would be the best to implement. The neuron model itself works properly and now it is the infrastructure that needs to be tinkered with. Overall, the foundation of the project is that Josephson junctions can be modeled to behave like neurons, and this system fits the bill. If I had used a different neuron model, I would almost certainly would have the same issues present here, so there is still much success to the project.
 
 ## References
 
@@ -126,8 +126,8 @@ The network does have the beginnings of something that can actually work. There 
 
 <img src="https://latex.codecogs.com/gif.latex?^{[4]}"/> Cheng, R., Goteti, U. S., &amp; Hamilton, M. C. (2019). Superconducting neuromorphic computing using Quantum Phase-Slip Junctions. IEEE Transactions on Applied Superconductivity, 29(5), 1-5. doi:10.1109/tasc.2019.2892111  
 
-<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/> Loy, J. (2020, March 4). How to build your own Neural Network from scratch in Python. Medium. https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6. 
+<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/> Loy, J. (2020, March 4). How to build your own Neural Network from scratch in Python. Medium. https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6  
 
-<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/> http://alexlenail.me/NN-SVG/index.html
+<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/> http://alexlenail.me/NN-SVG/index.html  
 
-<img src="https://latex.codecogs.com/gif.latex?^{[7]}"/> Christophe, François & Mikkonen, Tommi & Andalibi, Vafa & Koskimies, Kai & Laukkarinen, Teemu. (2015). Pattern recognition with Spiking Neural Networks: a simple training method. 
+<img src="https://latex.codecogs.com/gif.latex?^{[7]}"/> Christophe, François & Mikkonen, Tommi & Andalibi, Vafa & Koskimies, Kai & Laukkarinen, Teemu. (2015). Pattern recognition with Spiking Neural Networks: a simple training method. http://ceur-ws.org/Vol-1525/paper-21.pdf  
