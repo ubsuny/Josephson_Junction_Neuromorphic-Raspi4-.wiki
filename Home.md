@@ -92,7 +92,23 @@ In the Connecting Neurons notebook, I show a single neuron driving another neuro
 
 ## Spike Train, Membrane Potential and Learning
 
-Spiking neural networks now have an added complexity in that everything must be done in 'real time'. Weights can not be easily back propagated by a simple loss function.
+Spiking neural networks now have an added complexity in that everything must be done in 'real time'. Weights can not be easily back propagated by a simple loss function. Typically, the output of a neuron is converted into a spike train where at each reception of a spike, the potential increases and then decays with time such that if enough spikes are received in a certain time, the neuron spikes. In the model used, the connection is already defined, so there is no need to convert the output flux into a spike train to convert into a potential.
+
+### Learning
+
+The learning of the network is a bit more complicated. The most common way to train a spiking neural network is through an unsupervised learning process. This process means that the system is stimulated with the responses that are sought after and the neurons change their connections to out put a spiking neuron at the output. This method of learning was taken from a similar network to recognize a specific pattern<img src="https://latex.codecogs.com/gif.latex?^{[7]}"/>. The outputs now need to be binary for spiking and not spiking, so this does make things a little easier. The most common of this type of learning is Hebbian learning which has a learning rate multiplied by an exponential dependent on the time difference between input and output spiking, divided by a time scale. Here is the equation for it:
+
+<img src="https://latex.codecogs.com/gif.latex?\partial w = Ae^{\frac{t_o - t_i}{\tau}}"/> for <img src="https://latex.codecogs.com/gif.latex?t_o - t_i > 0"/>
+
+<img src="https://latex.codecogs.com/gif.latex?\partial w = -Be^{\frac{t_i - t_o}{\tau}}"/> for <img src="https://latex.codecogs.com/gif.latex?t_o - t_i < 0"/>
+
+A and B are the learning rates of the system, and o and i represent output and input timings respectively, and tau is the timescale for your firings. This allows the weights to change over time for the system. With this is it possible to set up a network of neurons that form a spiking neural network.
+
+The implementation and results of which are discussed in the 'Josephson Neural Network.ipynb' file with some mixed success. The system exhibits training to respond to specific stimuli, but with some of the implementation there is a limit on inhibiting a response.
+
+## Further Work
+
+The network does have the beginnings of something that can actually work. There are flaws to the learning methods discussed in the notebook and the implementation of the code could be improved. Feel free to give this a try for yourself and improve upon the code. Looking at the source papers and looking more into the methods of learning would be the best to implement. The neuron model itself works properly and now it is the infrastructure that needs to be tinkered with.
 
 ## References
 
@@ -107,3 +123,5 @@ Spiking neural networks now have an added complexity in that everything must be 
 <img src="https://latex.codecogs.com/gif.latex?^{[5]}"/> Loy, J. (2020, March 4). How to build your own Neural Network from scratch in Python. Medium. https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6. 
 
 <img src="https://latex.codecogs.com/gif.latex?^{[6]}"/> http://alexlenail.me/NN-SVG/index.html
+
+<img src="https://latex.codecogs.com/gif.latex?^{[7]}"/> Christophe, François & Mikkonen, Tommi & Andalibi, Vafa & Koskimies, Kai & Laukkarinen, Teemu. (2015). Pattern recognition with Spiking Neural Networks: a simple training method. 
