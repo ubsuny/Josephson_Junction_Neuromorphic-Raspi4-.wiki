@@ -106,11 +106,11 @@ A and B are the learning rates of the system, and o and i represent output and i
 
 ## The Network ('Josephson Neural Network.ipynb')
 
-The implementation and results of which are discussed in greater detail in the 'Josephson Neural Network.ipynb' file. It is again the same network discussed with the goal of acting like an XOR gate. This code ended up having mixed success. The system exhibits training to respond to specific stimuli, but with some of the implementation there is a limit on inhibiting a response. Here is what it looks like.
+The implementation and results of which are discussed in greater detail in the 'Josephson Neural Network.ipynb' file. It is again the same network discussed with the goal of acting like an XOR gate. This code ended up having mixed success. The system exhibits training to respond to specific stimuli, but with some of the implementation there is a limit on inhibiting a response. Here is what it looks like. Flux is the black, and current is the blue and red.
 
-<img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/7e1657f53b3d5261944125b906a6b7e9c40be4bd/Media/JJNetwork.png'/>
+<img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/2f55a44b359a9e80c8b4b2ef55be728cf2711558/Media/JJNetwork.png'/>
 
-There is some learning happening and the system responds better to the first input rather than the second, so the network appears to remember the first training better than the second part. Overall, it looks like if it had more work on it that it could work perfectly, but unfortunately I was unable to get to this desired conclusion.
+There is some learning happening and the system responds better to the first input rather than the second, so the network appears to remember the first training better than the second part. However, both inputs have the network spike even more than the first, probably because there is no inhibiting for input signals. The outcome does seem like a simpler OR gate that reacts more strongly to the first neuron in the input layer. Overall, it looks like if it had more work on it that it could work perfectly, but unfortunately I was unable to get to this desired conclusion.
 
 ### Further Work
 
