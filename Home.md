@@ -66,7 +66,7 @@ The following table from Crotty<img src="https://latex.codecogs.com/gif.latex?^{
 <img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/46cbf6a760323c80ec6d350c8ecacf3e1340f6b1/Speeds.png'/>  
 Comparing all the models, the estimated time for a JJ is orders of magnitudes higher than the other models, especially as the numbers of neurons increase. This is also true for sparse and dense networks, which represents the neurons being unconnected or connected all together respectively. Therefore, providing that a network can be created from these junctions, the overall speed of simulating biological neural networks should increase quite dramatically.
 
-## Simple Neural Network
+## Neural Networking ('Simple Neural Network.ipynb')
 
 The first step in developing a neural network out of Josephson Junctions is to know how to make a network in the first place. I was able to use the a guide and code found online<img src="https://latex.codecogs.com/gif.latex?^{[5]}"/>. Here my architecture is simple, there are two inputs for A and B and sent into a hidden layer with 4 weights, and then there is a single output. Here it is pictured<img src="https://latex.codecogs.com/gif.latex?^{[6]}"/>:
 
@@ -78,7 +78,7 @@ This however is not as simple as just using a function because now the system is
 
 This is for networks that behave much like neurons that fire when they reach a specific threshold of input, which is how they transmit information. The model of the Josephson junctions is exactly what is needed for a spiking neural network. Now instead of having inputs weights and outputs there are input neurons synapses and output neurons.
 
-## Connecting Neurons and Forming a Network
+## Connecting Neurons and Forming a Network ('Connecting Neurons.ipynb')
 
 In order to create a network of neurons, the first thing needed to do is give them the ability to connect through each other. Biologically, this is the synapse between the neurons, and is required to make other neurons fire. These are also the connections in our neural network and will what the weights of the network will be applied to. In Crotty<img src="https://latex.codecogs.com/gif.latex?^{[2]}"/>, the potential and the current of the synapse follow a system of coupled differential equations:  
 
@@ -90,7 +90,7 @@ and
 
 In the Connecting Neurons notebook, I show a single neuron driving another neuron when it fires by having a current that is only on for a length of time. When the first neuron stops, so does the driven one.
 
-## Spike Train, Membrane Potential and Learning
+## Spike Train, Membrane Potential and Learning ('Weights.ipynb')
 
 Spiking neural networks now have an added complexity in that everything must be done in 'real time'. Weights can not be easily back propagated by a simple loss function. Typically, the output of a neuron is converted into a spike train where at each reception of a spike, the potential increases and then decays with time such that if enough spikes are received in a certain time, the neuron spikes. In the model used, the connection is already defined, so there is no need to convert the output flux into a spike train to convert into a potential.
 
@@ -104,9 +104,15 @@ The learning of the network is a bit more complicated. The most common way to tr
 
 A and B are the learning rates of the system, and o and i represent output and input timings respectively, and tau is the timescale for your firings. This allows the weights to change over time for the system. With this is it possible to set up a network of neurons that form a spiking neural network.
 
-The implementation and results of which are discussed in the 'Josephson Neural Network.ipynb' file with some mixed success. The system exhibits training to respond to specific stimuli, but with some of the implementation there is a limit on inhibiting a response.
+## The Network ('Josephson Neural Network.ipynb')
 
-## Further Work
+The implementation and results of which are discussed in greater detail in the 'Josephson Neural Network.ipynb' file. It is again the same network discussed with the goal of acting like an XOR gate. This code ended up having mixed success. The system exhibits training to respond to specific stimuli, but with some of the implementation there is a limit on inhibiting a response. Here is what it looks like.
+
+<img src='https://github.com/ubsuny/Josephson_Junction_Neuromorphic-Raspi4-/blob/7e1657f53b3d5261944125b906a6b7e9c40be4bd/Media/JJNetwork.png'/>
+
+There is some learning happening and the system responds better to the first input rather than the second, so the network appears to remember the first training better than the second part. Overall, it looks like if it had more work on it that it could work perfectly, but unfortunately I was unable to get to this desired conclusion.
+
+### Further Work
 
 The network does have the beginnings of something that can actually work. There are flaws to the learning methods discussed in the notebook and the implementation of the code could be improved. Feel free to give this a try for yourself and improve upon the code. Looking at the source papers and looking more into the methods of learning would be the best to implement. The neuron model itself works properly and now it is the infrastructure that needs to be tinkered with.
 
