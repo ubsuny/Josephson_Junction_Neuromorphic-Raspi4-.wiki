@@ -116,6 +116,10 @@ There is some learning happening and the system responds better to the first inp
 
 The network does have the beginnings of something that can actually work. There are flaws to the learning methods discussed in the notebook and the implementation of the code could be improved. Feel free to give this a try for yourself and improve upon the code. Looking at the source papers and looking more into the methods of learning would be the best to implement. The neuron model itself works properly and now it is the infrastructure that needs to be tinkered with. Overall, the foundation of the project is that Josephson junctions can be modeled to behave like neurons, and this system fits the bill. If I had used a different neuron model, I would almost certainly would have the same issues present here, so there is still much success to the project.
 
+### Get Started!
+
+Creating the simplistic neural network I used for the baseline is detailed here: https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6. If you are coming from the video in the networking folder, this is the link you want! It goes through the basics of making this neural network for yourself. All it needs is numpy, and you are set to start coding this yourself! Like I said before, feel free to use my code how you like.
+
 ## References
 
 <img src="https://latex.codecogs.com/gif.latex?^{[1]}"/> Gross, R., &amp; Marx, A. (2005). Applied Superconductivity: Josephson Effect and Superconducting Electronics. Manuscript, Walther-Meißner-Institut, Garching. Retrieved from https://www.wmi.badw.de/teaching/Lecturenotes/AS/AS_Chapter3.pdf  
